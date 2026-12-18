@@ -30,7 +30,7 @@ class Book {
 // Добавьте метод getFileName(), который возвращает
 // название книги с форматом файла.
 
-class EBook {
+class EBook extends Book {
     constructor(title, author, format) {
         super(title, author);
         this.format = format;
